@@ -8,6 +8,7 @@ export type RouteKey =
   | 'schedule'
   | 'pet-hotel'
   | 'vet-consult'
+  | 'pawbot'
   | 'consult-chat'
   | 'live'
   | 'pet-taxi'
