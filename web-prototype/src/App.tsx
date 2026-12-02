@@ -109,37 +109,9 @@ export default function App() {
 
   const {itemCount} = calculateCartTotals(cart, false);
 
-  const quickTabs: Array<{key: RouteKey; label: string}> = [
-    {key: 'login', label: 'Login'},
-    {key: 'register', label: 'Register'},
-    {key: 'home', label: 'Home'},
-    {key: 'schedule', label: 'Jadwal'},
-    {key: 'cart', label: 'Cart'},
-    {key: 'payment-status', label: 'Status Bayar'},
-  ];
-
   return (
-    <div className="min-h-screen bg-[#E9F1F8] sm:py-5 sm:px-4 flex flex-col items-center">
-      {/* Compact desktop-only flow bar outside mobile screen */}
-      <div className="mb-3 hidden sm:flex flex-wrap items-center justify-center gap-1.5 rounded-full border border-[#D8E5F1] bg-white/90 px-3 py-1.5 shadow-sm">
-        {quickTabs.map((t) => (
-          <button
-            key={t.key}
-            type="button"
-            onClick={() => navigate(t.key)}
-            className={`rounded-full px-3 py-1 text-[11.5px] font-bold transition-colors cursor-pointer ${
-              route === t.key
-                ? 'bg-[#0FA5E9] text-white'
-                : 'text-[#64748B] hover:bg-[#F3F5F8]'
-            }`}
-          >
-            {t.label}
-          </button>
-        ))}
-      </div>
-
-      {/* Mobile Viewport Frame */}
-      <main className="relative w-full max-w-[395px] h-dvh sm:h-[820px] sm:rounded-[34px] sm:border-[6px] sm:border-[#1E293B] bg-[#F4F8FC] sm:shadow-2xl overflow-hidden flex flex-col">
+    <div className="min-h-dvh bg-[#F4F8FC] flex flex-col items-center">
+      <main className="relative w-full max-w-[430px] h-dvh bg-[#F4F8FC] overflow-hidden flex flex-col">
         <div
           ref={scrollContainerRef}
           className="flex-1 min-h-0 flex flex-col overflow-y-auto"
