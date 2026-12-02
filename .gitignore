@@ -1,8 +1,30 @@
-node_modules/
-build/
-dist/
-coverage/
+# OS / editor
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
 *.log
+
+# Secrets
 .env*
 !.env.example
+
+# Node (web-prototype)
+node_modules/
+dist/
+build/
+coverage/
+
+# Flutter / Dart (mobile)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+mobile/build/
+*.iml
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/

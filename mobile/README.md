@@ -1,4 +1,4 @@
-# Pawcation — Mobile App (Flutter / Dart)
+﻿# Pawcation — Mobile App (Flutter / Dart)
 
 Aplikasi mobile UI/UX **Pawcation** (Sanctuary, Pet Hotel, Konsultasi Dokter Hewan, Marketplace, Jadwal & Agenda Anabul, Live Cam, Pet Taxi, dan Rekam Medis) menggunakan **Flutter (Dart)** dengan data statis/dummy dan reusable widgets.
 
@@ -6,7 +6,7 @@ Aplikasi mobile UI/UX **Pawcation** (Sanctuary, Pet Hotel, Konsultasi Dokter Hew
 
 1. Masuk ke folder proyek Flutter:
    ```bash
-   cd flutter_app
+   cd mobile
    ```
 2. Jika folder `android/`, `ios/`, atau `web/` belum dibuat pada mesin lokal Anda, jalankan:
    ```bash
