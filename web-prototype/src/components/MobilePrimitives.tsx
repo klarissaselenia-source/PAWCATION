@@ -34,11 +34,12 @@ export function PawcationHeader({
           </button>
         )}
       </div>
-      <div className="flex items-center gap-1.5">
-        <PawPrint className="h-5 w-5 fill-[#0FA5E9] text-[#0FA5E9]" />
-        <span className="text-[17px] font-extrabold tracking-tight text-[#1E293B]">
-          Pawcation
-        </span>
+      <div className="flex items-center">
+        <img
+          src="/assets/images/pawcation_logo.jpg"
+          alt="Pawcation"
+          className="h-6 w-auto object-contain"
+        />
       </div>
       <div className="flex w-10 justify-end">{trailing}</div>
     </header>

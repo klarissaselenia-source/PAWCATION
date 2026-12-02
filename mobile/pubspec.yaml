@@ -19,6 +19,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/images/pawcation_logo.jpg
     - assets/images/dodo_avatar.png
     - assets/images/payment_success_hero.png
     - assets/images/register_pets_cluster.png
