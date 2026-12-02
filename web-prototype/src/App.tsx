@@ -11,6 +11,7 @@ import {
   RegisterScreen,
   ScheduleScreen,
 } from './screens/AuthAndScheduleScreens';
+import {PawbotScreen} from './screens/PawbotScreen';
 import {
   AccountScreen,
   CartScreen,
@@ -182,6 +183,7 @@ export default function App() {
               onNavigate={navigate}
             />
           )}
+          {route === 'pawbot' && <PawbotScreen onNavigate={navigate} />}
           {route === 'consult-chat' && (
             <ConsultChatScreen
               messages={messages}
