@@ -49,26 +49,12 @@ class PawcationAppBar extends StatelessWidget implements PreferredSizeWidget {
                       : const SizedBox.shrink(),
                 ),
                 const Expanded(
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        Icons.pets_rounded,
-                        color: PawcationColors.primary,
-                        size: 20,
-                      ),
-                      SizedBox(width: 6),
-                      Text(
-                        'Pawcation',
-                        style: TextStyle(
-                          fontSize: 17,
-                          fontWeight: FontWeight.w800,
-                          color: PawcationColors.textPrimary,
-                          letterSpacing: -0.2,
-                        ),
-                      ),
-                    ],
+                  child: Center(
+                    child: Image(
+                      image: AssetImage('assets/images/pawcation_logo.jpg'),
+                      height: 24,
+                      fit: BoxFit.contain,
+                    ),
                   ),
                 ),
                 SizedBox(
