@@ -5,11 +5,41 @@ import {
   ChevronLeft,
   Home,
   PawPrint,
-  Stethoscope,
   Store,
   User,
 } from 'lucide-react';
 import type {RouteKey} from '../utils/pawcationLogic';
+
+export function PawbotIcon({className = 'h-5 w-5'}: {className?: string}) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      {/* Robot antenna */}
+      <circle cx="12" cy="2.5" r="1" />
+      <path d="M12 3.5V6" />
+      {/* Robot dog head */}
+      <rect x="6" y="6" width="12" height="13" rx="3.5" />
+      {/* Mechanical floppy dog ears */}
+      <path d="M6 8.5L3.5 10.5v4.5a1 1 0 0 0 1 1H6" />
+      <path d="M18 8.5L20.5 10.5v4.5a1 1 0 0 1-1 1H18" />
+      {/* LED eyes */}
+      <circle cx="9.5" cy="10.8" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="14.5" cy="10.8" r="0.9" fill="currentColor" stroke="none" />
+      {/* Dog nose & snout */}
+      <path d="M10.5 13.5h3l-1.5 1.5-1.5-1.5z" fill="currentColor" stroke="none" />
+      <path d="M12 15v1.5" />
+      <path d="M10 16.5h4" />
+    </svg>
+  );
+}
 
 export function PawcationHeader({
   showBack = true,
@@ -84,9 +114,9 @@ export function PawcationBottomNav({
     {key: 'marketplace', label: 'Belanja', icon: <Store className="h-5 w-5" />},
     {key: 'schedule', label: 'Jadwal', icon: <Calendar className="h-5 w-5" />},
     {
-      key: 'vet-consult',
-      label: 'Dokter',
-      icon: <Stethoscope className="h-5 w-5" />,
+      key: 'pawbot',
+      label: 'Pawbot',
+      icon: <PawbotIcon className="h-5 w-5" />,
     },
     {key: 'account', label: 'Akun', icon: <User className="h-5 w-5" />},
   ];
