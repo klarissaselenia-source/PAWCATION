@@ -19,7 +19,7 @@ Live Cam, Pet Taxi, Rekam Medis, Login/Register, dan Akun.
 ## Tech Stack
 
 - **Mobile:** Flutter 3 / Dart 3
-- **Database:** PostgreSQL via [Supabase](https://supabase.com) (rencana)
+- **Database:** PostgreSQL
 - **Backend:** Supabase (Auth, REST otomatis, Storage, Realtime). Lihat [`backend/README.md`](backend/README.md)
 
 ## Menjalankan Aplikasi Mobile
